@@ -1,0 +1,1896 @@
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --main-background: #ffffff;
+    --page-background: #f6f8fc;
+
+    --primary-background: #021f5d;
+    --primary-light: #eef3ff;
+
+    --text-dark: #172033;
+    --text-color: #596273;
+    --text-light: #8b93a3;
+
+    --border-color: #e5e9f0;
+
+    --green: #16845b;
+    --red: #c84b4b;
+
+    --radius: 12px;
+}
+
+
+/* =========================================================
+   BODY
+========================================================= */
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+
+    margin: 0;
+    padding: 0;
+
+    background-color: var(--page-background);
+
+    color: var(--text-dark);
+
+    font-family:
+        "Segoe UI",
+        Tahoma,
+        Geneva,
+        Verdana,
+        sans-serif;
+
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    border: none;
+    background: none;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+ul {
+    list-style: none;
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+}
+
+.container_wrapper {
+    width: 100%;
+    min-height: 100vh;
+
+    display: block;
+}
+
+
+/* =========================================================
+   DESKTOP SIDEBAR
+========================================================= */
+
+.container__wrapper_right {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 230px;
+    height: 100vh;
+
+    background-color: var(--main-background);
+
+    border-right: 1px solid var(--border-color);
+
+    overflow-y: auto;
+
+    z-index: 1000;
+}
+
+
+/* =========================================================
+   NAVBAR
+========================================================= */
+
+.navBar {
+    width: 100%;
+}
+
+
+/* =========================================================
+   LOGO
+========================================================= */
+
+.nav__bar_logo {
+    width: 100%;
+    height: 80px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 7px;
+
+    padding: 20px;
+}
+
+.nav__bar_logo h2 {
+    color: var(--primary-background);
+
+    font-size: 22px;
+    font-weight: 800;
+
+    letter-spacing: 0.5px;
+}
+
+.logo {
+    width: 30px;
+    height: 30px;
+
+    object-fit: contain;
+}
+
+
+/* =========================================================
+   DESKTOP NAVIGATION
+========================================================= */
+
+.nav_bar {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 5px;
+
+    padding: 15px;
+}
+
+.nav_bar li {
+    width: 100%;
+}
+
+.nav_bar li a {
+    width: 100%;
+    min-height: 50px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+
+    padding: 0 15px;
+
+    color: var(--text-color);
+
+    font-size: 16px;
+    font-weight: 500;
+
+    border-radius: 9px;
+
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.nav_bar li a i {
+    width: 22px;
+
+    text-align: center;
+
+    font-size: 18px;
+}
+
+.nav_bar li a:hover {
+    background-color: var(--primary-light);
+
+    color: var(--primary-background);
+}
+
+.nav_bar li.active a {
+    background-color: var(--primary-background);
+
+    color: var(--main-background);
+}
+
+
+/* =========================================================
+   MAIN CONTENT
+========================================================= */
+
+.container__wrapper_main {
+    width: calc(100% - 230px);
+
+    min-height: 100vh;
+
+    margin-left: 230px;
+
+    background-color: var(--page-background);
+}
+
+
+/* =========================================================
+   RIGHT SECTION
+========================================================= */
+
+.container__wrapper_left {
+    display: none;
+}
+
+
+/* =========================================================
+   PROFILE / HEADER
+========================================================= */
+
+.profile {
+    width: 100%;
+    min-height: 80px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 15px 30px;
+
+    background-color: var(--main-background);
+
+    border-bottom: 1px solid var(--border-color);
+}
+
+.profile_box1 {
+    display: flex;
+    align-items: center;
+
+    gap: 5px;
+}
+
+.profile_box1 h2 {
+    font-size: 24px;
+    font-weight: 650;
+}
+
+.profile_box2 {
+    display: flex;
+    align-items: center;
+
+    gap: 18px;
+}
+
+
+/* =========================================================
+   NOTIFICATION
+========================================================= */
+
+.header_icon {
+    position: relative;
+
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--text-color);
+
+    background-color: var(--main-background);
+
+    border: 1px solid var(--border-color);
+
+    border-radius: 50%;
+}
+
+.header_icon:hover {
+    background-color: var(--primary-light);
+
+    color: var(--primary-background);
+}
+
+.notification_icon {
+    position: relative;
+}
+
+.notification_badge {
+    position: absolute;
+
+    top: -4px;
+    right: -4px;
+
+    min-width: 19px;
+    height: 19px;
+
+    padding: 0 5px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #d94141;
+    color: white;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    line-height: 1;
+
+    border: 2px solid white;
+
+    border-radius: 50%;
+}
+
+
+/* =========================================================
+   PROFILE USER
+========================================================= */
+
+.profile_user {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+}
+
+.profile_initial {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--primary-background);
+
+    color: white;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    border-radius: 50%;
+}
+
+.user_details {
+    display: flex;
+    flex-direction: column;
+
+    gap: 2px;
+}
+
+.user_details strong {
+    font-size: 15px;
+}
+
+.user_details small {
+    color: var(--text-light);
+
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   DASHBOARD CONTENT
+========================================================= */
+
+.dashboard_content {
+    width: 100%;
+    max-width: 1350px;
+
+    margin: 0 auto;
+
+    padding: 25px 30px;
+}
+
+
+/* =========================================================
+   SECTION HEADER
+========================================================= */
+
+.section_header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 15px;
+}
+
+.section_header h2 {
+    font-size: 21px;
+    font-weight: 650;
+}
+
+.section_label {
+    color: var(--text-light);
+
+    font-size: 12px;
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 3px;
+}
+
+.section_header > a {
+    display: flex;
+    align-items: center;
+
+    gap: 6px;
+
+    color: var(--primary-background);
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   TOP DASHBOARD
+========================================================= */
+
+.top_dashboard {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: 1.4fr 1fr;
+
+    gap: 18px;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================================================
+   ACCOUNT BALANCE
+========================================================= */
+
+.account_balance {
+    width: 100%;
+    min-height: 215px;
+
+    padding: 25px;
+
+    background-color: var(--primary-background);
+
+    color: white;
+
+    border-radius: var(--radius);
+
+    box-shadow:
+        0 8px 25px rgba(2, 31, 93, 0.12);
+}
+
+.balance_top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.balance_top p {
+    color: #cbd6ed;
+
+    font-size: 15px;
+
+    margin-bottom: 8px;
+}
+
+.balance_top h1 {
+    font-size: 38px;
+    font-weight: 650;
+
+    letter-spacing: -1px;
+}
+
+.balance_eye {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    border-radius: 50%;
+}
+
+.balance_eye:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.balance_bottom {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 20px;
+
+    margin-top: 30px;
+    padding-top: 18px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.number_row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.number_row strong {
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+.show_number {
+    color: inherit;
+    font-size: 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+}
+
+.show_number:hover {
+    opacity: 0.7;
+}
+
+
+/* =========================================================
+   QUICK ACTIONS
+========================================================= */
+
+.quick {
+    width: 100%;
+
+    padding: 20px;
+
+    background-color: white;
+
+    border: 1px solid var(--border-color);
+
+    border-radius: var(--radius);
+}
+
+.quick_action {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 5px;
+}
+
+.quick_action li {
+    min-width: 0;
+}
+
+.quick_action li a {
+    min-height: 115px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    color: var(--text-color);
+
+    font-size: 14px;
+
+    border-radius: 10px;
+}
+
+.quick_action li a:hover {
+    background-color: var(--primary-light);
+
+    color: var(--primary-background);
+}
+
+.quick_icon {
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--primary-light);
+
+    color: var(--primary-background);
+
+    border-radius: 50%;
+
+    font-size: 18px;
+}
+
+
+/* =========================================================
+   ACCOUNTS
+========================================================= */
+
+.accounts_section {
+    width: 100%;
+
+    margin-bottom: 25px;
+}
+
+.accounts_grid {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 15px;
+}
+
+.account_card {
+    min-height: 190px;
+
+    padding: 20px;
+
+    background-color: white;
+
+    border: 1px solid var(--border-color);
+
+    border-radius: var(--radius);
+
+    transition: transform 0.2s ease;
+}
+
+.account_card:hover {
+    transform: translateY(-2px);
+}
+
+.account_card_top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 20px;
+}
+
+.account_card_icon {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--primary-light);
+
+    color: var(--primary-background);
+
+    border-radius: 9px;
+
+    font-size: 17px;
+}
+
+.account_card_top button {
+    color: var(--text-light);
+
+    font-size: 17px;
+}
+
+.account_card p {
+    color: var(--text-color);
+
+    font-size: 14px;
+
+    margin-bottom: 6px;
+}
+
+.account_card h2 {
+    font-size: 26px;
+    font-weight: 650;
+
+    margin-bottom: 5px;
+}
+
+.account_card > span {
+    color: var(--text-light);
+
+    font-size: 13px;
+}
+
+.account_card_bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-top: 20px;
+    padding-top: 12px;
+
+    border-top: 1px solid var(--border-color);
+
+    color: var(--text-light);
+
+    font-size: 12px;
+}
+
+.positive {
+    color: var(--green);
+}
+
+
+/* =========================================================
+   DASHBOARD GRID
+========================================================= */
+
+.dashboard_grid {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: 1.4fr 1fr;
+
+    gap: 18px;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================================================
+   COMMON BOXES
+========================================================= */
+
+.transactions_box,
+.payments_box,
+.spending_box,
+.goal_box,
+.credit_summary,
+.security_box {
+    width: 100%;
+
+    padding: 20px;
+
+    background-color: white;
+
+    border: 1px solid var(--border-color);
+
+    border-radius: var(--radius);
+}
+
+
+/* =========================================================
+   RECENT TRANSACTIONS
+========================================================= */
+
+.transaction_list {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.transaction {
+    width: 100%;
+    min-height: 68px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    border-bottom: 1px solid var(--border-color);
+}
+
+.transaction:last-child {
+    border-bottom: none;
+}
+
+.transaction_icon {
+    width: 40px;
+    height: 40px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--primary-light);
+
+    color: var(--primary-background);
+
+    border-radius: 50%;
+
+    font-size: 16px;
+}
+
+.transaction_info {
+    flex: 1;
+
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+.transaction_info strong {
+    font-size: 15px;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+}
+
+.transaction_info span {
+    color: var(--text-light);
+
+    font-size: 12px;
+}
+
+.expense {
+    color: var(--text-dark);
+
+    font-size: 14px;
+
+    white-space: nowrap;
+}
+
+.income {
+    color: var(--green);
+
+    font-size: 14px;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   UPCOMING PAYMENTS
+========================================================= */
+
+.payment_list {
+    display: flex;
+    flex-direction: column;
+}
+
+.payment {
+    width: 100%;
+    min-height: 68px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    border-bottom: 1px solid var(--border-color);
+}
+
+.payment:last-child {
+    border-bottom: none;
+}
+
+.payment_icon {
+    width: 40px;
+    height: 40px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--primary-light);
+
+    color: var(--primary-background);
+
+    border-radius: 50%;
+
+    font-size: 16px;
+}
+
+.payment > div:nth-child(2) {
+    flex: 1;
+
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+.payment strong {
+    font-size: 14px;
+}
+
+.payment span {
+    color: var(--text-light);
+
+    font-size: 12px;
+}
+
+.payment > strong {
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   SPENDING
+========================================================= */
+
+.spending_total {
+    display: flex;
+    flex-direction: column;
+
+    margin-bottom: 20px;
+}
+
+.spending_total strong {
+    font-size: 30px;
+    font-weight: 650;
+}
+
+.spending_total span {
+    color: var(--text-light);
+
+    font-size: 13px;
+
+    margin-top: 3px;
+}
+
+.period_button {
+    display: flex;
+    align-items: center;
+
+    gap: 6px;
+
+    padding: 8px 10px;
+
+    background-color: #f6f7fa;
+
+    color: var(--text-color);
+
+    border-radius: 7px;
+
+    font-size: 12px;
+}
+
+.spending_categories {
+    display: flex;
+    flex-direction: column;
+
+    gap: 14px;
+}
+
+.spending_category {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    color: var(--text-color);
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   SAVINGS GOAL
+========================================================= */
+
+.goal_icon {
+    width: 46px;
+    height: 46px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 15px;
+
+    background-color: var(--primary-light);
+
+    color: var(--primary-background);
+
+    border-radius: 50%;
+
+    font-size: 18px;
+}
+
+.goal_box h3 {
+    font-size: 17px;
+
+    margin-bottom: 10px;
+}
+
+.goal_amount {
+    display: flex;
+    align-items: baseline;
+
+    gap: 5px;
+
+    margin-bottom: 12px;
+}
+
+.goal_amount strong {
+    font-size: 28px;
+}
+
+.goal_amount span {
+    color: var(--text-light);
+
+    font-size: 13px;
+}
+
+.progress_bar {
+    width: 100%;
+    height: 8px;
+
+    overflow: hidden;
+
+    background-color: #e9edf4;
+
+    border-radius: 10px;
+}
+
+.progress_value {
+    width: 64%;
+    height: 100%;
+
+    background-color: var(--primary-background);
+
+    border-radius: 10px;
+}
+
+.goal_footer {
+    display: flex;
+    justify-content: space-between;
+
+    margin-top: 10px;
+
+    color: var(--text-light);
+
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   CREDIT CARD
+========================================================= */
+
+.credit_summary {
+    background-color: var(--primary-background);
+
+    color: white;
+}
+
+.credit_summary .section_label {
+    color: #aebbd5;
+}
+
+.credit_summary .section_header h2 {
+    color: white;
+}
+
+.credit_number {
+    margin: 28px 0;
+
+    font-size: 20px;
+
+    letter-spacing: 3px;
+}
+
+.credit_details {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 20px;
+}
+
+.credit_details div {
+    display: flex;
+    flex-direction: column;
+
+    gap: 5px;
+}
+
+.credit_details span {
+    color: #b8c5df;
+
+    font-size: 12px;
+}
+
+.credit_details strong {
+    font-size: 16px;
+}
+
+
+/* =========================================================
+   SECURITY
+========================================================= */
+
+.security_item {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 16px;
+}
+
+.security_check {
+    width: 37px;
+    height: 37px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #eaf8f1;
+
+    color: var(--green);
+
+    border-radius: 50%;
+}
+
+.security_item div:last-child {
+    display: flex;
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+.security_item strong {
+    font-size: 14px;
+}
+
+.security_item span {
+    color: var(--text-light);
+
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   REWARDS / OFFERS
+========================================================= */
+
+.offers_box {
+    width: 100%;
+
+    margin-bottom: 25px;
+
+    padding: 20px;
+
+    background-color: white;
+
+    border: 1px solid var(--border-color);
+
+    border-radius: var(--radius);
+}
+
+.offers_grid {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 15px;
+}
+
+.offer {
+    display: flex;
+
+    gap: 13px;
+
+    padding: 16px;
+
+    background-color: #fafbfe;
+
+    border: 1px solid var(--border-color);
+
+    border-radius: 10px;
+}
+
+.offer_icon {
+    width: 42px;
+    height: 42px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--primary-light);
+
+    color: var(--primary-background);
+
+    border-radius: 9px;
+
+    font-size: 17px;
+}
+
+.offer div:last-child {
+    display: flex;
+    flex-direction: column;
+
+    gap: 6px;
+}
+
+.offer strong {
+    font-size: 14px;
+}
+
+.offer p {
+    color: var(--text-light);
+
+    font-size: 12px;
+
+    line-height: 1.5;
+}
+
+.offer a {
+    color: var(--primary-background);
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   SUPPORT
+========================================================= */
+
+.support_box {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 18px 20px;
+
+    background-color: var(--primary-light);
+
+    border-radius: var(--radius);
+}
+
+.support_icon {
+    width: 45px;
+    height: 45px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--primary-background);
+
+    color: white;
+
+    border-radius: 50%;
+
+    font-size: 18px;
+}
+
+.support_box div:nth-child(2) {
+    flex: 1;
+}
+
+.support_box h3 {
+    font-size: 16px;
+
+    margin-bottom: 3px;
+}
+
+.support_box p {
+    color: var(--text-color);
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   MOBILE NAVIGATION DEFAULT
+========================================================= */
+
+.mobile_navigation {
+    display: none;
+}
+
+.mobile_nav_bar {
+    display: none;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    .container__wrapper_right {
+        width: 200px;
+    }
+
+    .container__wrapper_main {
+        width: calc(100% - 200px);
+
+        margin-left: 200px;
+    }
+
+    .top_dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .accounts_grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .offers_grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    html,
+    body {
+        width: 100%;
+
+        overflow-x: hidden;
+    }
+
+
+    /* -----------------------------------------------------
+       HIDE DESKTOP SIDEBAR
+    ----------------------------------------------------- */
+
+    .container__wrapper_right {
+        display: none;
+    }
+
+    .container__wrapper_left {
+        display: none;
+    }
+
+
+    /* -----------------------------------------------------
+       MAIN
+    ----------------------------------------------------- */
+
+    .container_wrapper {
+        display: block;
+
+        width: 100%;
+
+        min-height: 100vh;
+    }
+
+    .container__wrapper_main {
+        width: 100%;
+
+        min-height: 100vh;
+
+        margin-left: 0;
+
+        padding-bottom: 95px;
+    }
+
+
+    /* -----------------------------------------------------
+       HEADER
+    ----------------------------------------------------- */
+
+    .profile {
+        width: 100%;
+
+        min-height: 70px;
+
+        padding: 15px;
+
+        background-color: white;
+    }
+
+    .small_text {
+        display: none;
+    }
+
+    .profile_box1 h2 {
+        font-size: 20px;
+    }
+
+    .profile_box2 {
+        gap: 8px;
+    }
+
+    .header_icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .profile_initial {
+        width: 36px;
+        height: 36px;
+    }
+
+    .user_details {
+        display: none;
+    }
+
+
+    /* -----------------------------------------------------
+       DASHBOARD
+    ----------------------------------------------------- */
+
+    .dashboard_content {
+        width: 100%;
+
+        padding: 15px;
+    }
+
+
+    /* -----------------------------------------------------
+       TOP DASHBOARD
+    ----------------------------------------------------- */
+
+    .top_dashboard {
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+
+        gap: 15px;
+
+        margin-bottom: 20px;
+    }
+
+
+    /* -----------------------------------------------------
+       BALANCE
+    ----------------------------------------------------- */
+
+    .account_balance {
+        width: 100%;
+
+        min-height: 200px;
+
+        padding: 20px;
+
+        border-radius: 12px;
+    }
+
+    .balance_top p {
+        font-size: 13px;
+    }
+
+    .balance_top h1 {
+        font-size: 29px;
+    }
+
+    .balance_bottom {
+        margin-top: 25px;
+    }
+
+    .balance_bottom span {
+        font-size: 12px;
+    }
+
+    .balance_bottom strong {
+        font-size: 15px;
+    }
+
+
+    /* -----------------------------------------------------
+       QUICK ACTIONS
+    ----------------------------------------------------- */
+
+    .quick {
+        width: 100%;
+
+        padding: 15px;
+
+        border-radius: 12px;
+    }
+
+    .quick_action {
+        width: 100%;
+
+        grid-template-columns: repeat(4, 1fr);
+
+        gap: 2px;
+    }
+
+    .quick_action li a {
+        min-height: 90px;
+
+        gap: 7px;
+
+        font-size: 12px;
+    }
+
+    .quick_icon {
+        width: 38px;
+        height: 38px;
+
+        font-size: 16px;
+    }
+
+
+    /* -----------------------------------------------------
+       SECTION HEADERS
+    ----------------------------------------------------- */
+
+    .section_header h2 {
+        font-size: 19px;
+    }
+
+    .section_label {
+        font-size: 11px;
+    }
+
+
+    /* -----------------------------------------------------
+       ACCOUNTS
+    ----------------------------------------------------- */
+
+    .accounts_section {
+        margin-bottom: 20px;
+    }
+
+    .accounts_grid {
+        display: flex;
+
+        overflow-x: auto;
+
+        gap: 12px;
+
+        padding-bottom: 5px;
+
+        scrollbar-width: none;
+    }
+
+    .accounts_grid::-webkit-scrollbar {
+        display: none;
+    }
+
+    .account_card {
+        width: 260px;
+        min-width: 260px;
+
+        min-height: 190px;
+
+        flex-shrink: 0;
+    }
+
+    .account_card p {
+        font-size: 13px;
+    }
+
+    .account_card h2 {
+        font-size: 24px;
+    }
+
+    .account_card > span {
+        font-size: 12px;
+    }
+
+
+    /* -----------------------------------------------------
+       DASHBOARD GRID
+    ----------------------------------------------------- */
+
+    .dashboard_grid {
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+
+        gap: 15px;
+
+        margin-bottom: 20px;
+    }
+
+    .transactions_box,
+    .payments_box,
+    .spending_box,
+    .goal_box,
+    .credit_summary,
+    .security_box {
+        width: 100%;
+
+        padding: 17px;
+
+        border-radius: 12px;
+    }
+
+
+    /* -----------------------------------------------------
+       TRANSACTIONS
+    ----------------------------------------------------- */
+
+    .transaction {
+        min-height: 68px;
+    }
+
+    .transaction_icon {
+        width: 38px;
+        height: 38px;
+
+        font-size: 15px;
+    }
+
+    .transaction_info strong {
+        font-size: 14px;
+    }
+
+    .transaction_info span {
+        font-size: 11px;
+    }
+
+    .expense,
+    .income {
+        font-size: 13px;
+    }
+
+
+    /* -----------------------------------------------------
+       PAYMENTS
+    ----------------------------------------------------- */
+
+    .payment {
+        min-height: 68px;
+    }
+
+    .payment strong {
+        font-size: 13px;
+    }
+
+    .payment span {
+        font-size: 11px;
+    }
+
+
+    /* -----------------------------------------------------
+       SPENDING
+    ----------------------------------------------------- */
+
+    .spending_total strong {
+        font-size: 28px;
+    }
+
+    .spending_total span {
+        font-size: 12px;
+    }
+
+    .spending_category {
+        font-size: 13px;
+    }
+
+
+    /* -----------------------------------------------------
+       SAVINGS
+    ----------------------------------------------------- */
+
+    .goal_box h3 {
+        font-size: 16px;
+    }
+
+    .goal_amount strong {
+        font-size: 26px;
+    }
+
+    .goal_amount span {
+        font-size: 12px;
+    }
+
+
+    /* -----------------------------------------------------
+       CREDIT CARD
+    ----------------------------------------------------- */
+
+    .credit_number {
+        font-size: 17px;
+
+        letter-spacing: 2px;
+    }
+
+    .credit_details span {
+        font-size: 11px;
+    }
+
+    .credit_details strong {
+        font-size: 15px;
+    }
+
+
+    /* -----------------------------------------------------
+       SECURITY
+    ----------------------------------------------------- */
+
+    .security_item strong {
+        font-size: 13px;
+    }
+
+    .security_item span {
+        font-size: 11px;
+    }
+
+
+    /* -----------------------------------------------------
+       OFFERS
+    ----------------------------------------------------- */
+
+    .offers_box {
+        padding: 17px;
+
+        margin-bottom: 20px;
+    }
+
+    .offers_grid {
+        display: flex;
+
+        overflow-x: auto;
+
+        gap: 12px;
+
+        padding-bottom: 5px;
+
+        scrollbar-width: none;
+    }
+
+    .offers_grid::-webkit-scrollbar {
+        display: none;
+    }
+
+    .offer {
+        width: 270px;
+        min-width: 270px;
+
+        flex-shrink: 0;
+    }
+
+    .offer strong {
+        font-size: 13px;
+    }
+
+    .offer p {
+        font-size: 11px;
+    }
+
+
+    /* -----------------------------------------------------
+       SUPPORT
+    ----------------------------------------------------- */
+
+    .support_box {
+        width: 100%;
+
+        padding: 15px;
+
+        border-radius: 12px;
+    }
+
+    .support_box h3 {
+        font-size: 15px;
+    }
+
+    .support_box p {
+        font-size: 12px;
+    }
+
+    .support_box > a {
+        display: none;
+    }
+
+
+    /* =====================================================
+       MOBILE BOTTOM NAVIGATION
+    ===================================================== */
+
+    .mobile_navigation {
+        position: fixed;
+
+        left: 2.5%;
+        bottom: 10px;
+
+        display: block;
+
+        width: 95%;
+        height: 70px;
+
+        background-color: white;
+
+        border: 1px solid var(--border-color);
+
+        border-radius: 12px;
+
+        z-index: 9999;
+
+        box-shadow:
+            0 6px 25px rgba(0, 0, 0, 0.08);
+    }
+
+    .mobile_nav_bar {
+        width: 100%;
+        height: 70px;
+
+        display: flex;
+
+        align-items: center;
+        justify-content: space-around;
+
+        padding: 5px;
+    }
+
+    .mobile_nav_bar li {
+        width: 25%;
+        height: 60px;
+    }
+
+    .mobile_nav_bar li a {
+        width: 100%;
+        height: 60px;
+
+        display: flex;
+        flex-direction: column;
+
+        align-items: center;
+        justify-content: center;
+
+        gap: 4px;
+
+        color: var(--text-light);
+
+        font-size: 12px;
+
+        border-radius: 9px;
+    }
+
+    .mobile_nav_bar li a i {
+        font-size: 19px;
+    }
+
+    .mobile_nav_bar li.active a {
+        background-color: var(--primary-background);
+
+        color: white;
+    }
+}

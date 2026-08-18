@@ -1,0 +1,1490 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Evercrest Banking</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <script src="https://kit.fontawesome.com/80c2ede13c.js" crossorigin="anonymous">
+    </script>
+
+    <!-- Favi Icon-->
+    <link rel="icon" href="evercrest_faviicon.png">
+</head>
+
+
+<body>
+
+    <div class="container">
+
+        <div class="container_wrapper">
+
+
+            <!-- =================================================
+             DESKTOP SIDEBAR
+        ================================================== -->
+
+            <aside class="container__wrapper_right">
+
+                <nav class="navBar">
+
+                    <!-- LOGO -->
+                    <div class="nav__bar_logo">
+
+                        <h2>EVERCREST</h2>
+
+                        <img src="Evercrest.png" alt="Evercrest Logo" class="logo" width="30">
+
+                    </div>
+
+
+                    <!-- SIDEBAR MENU -->
+                    <ul class="nav_bar">
+
+                        <li class="active">
+                            <a href="#">
+                                <i class="fa-solid fa-house"></i>
+                                <span>Home</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                <i class="fa-solid fa-wallet"></i>
+                                <span>Accounts</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                <i class="fa-solid fa-piggy-bank"></i>
+                                <span>Savings</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                                <span>Transactions</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                <i class="fa-solid fa-file-invoice"></i>
+                                <span>Statements</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                <i class="fa-solid fa-credit-card"></i>
+                                <span>Credit Cards</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                <i class="fa-solid fa-hand-holding-dollar"></i>
+                                <span>Loans</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                <i class="fa-solid fa-gift"></i>
+                                <span>Rewards</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                <i class="fa-solid fa-gear"></i>
+                                <span>Settings</span>
+                            </a>
+                        </li>
+
+                    </ul>
+
+
+                    <!-- HELP -->
+                    <div class="sidebar_help">
+
+                        <a href="#">
+                            <i class="fa-solid fa-circle-question"></i>
+                            <span>Help & Support</span>
+                        </a>
+
+                    </div>
+
+
+                    <!-- LOGOUT -->
+                    <div class="sidebar_logout">
+
+                        <a href="#">
+                            <i class="fa-solid fa-right-from-bracket"></i>
+                            <span>Log Out</span>
+                        </a>
+
+                    </div>
+
+                </nav>
+
+            </aside>
+
+
+
+            <!-- =================================================
+             MAIN CONTENT
+        ================================================== -->
+
+            <main class="container__wrapper_main">
+
+
+                <!-- =================================================
+                 HEADER
+            ================================================== -->
+
+                <header class="profile">
+
+                    <div class="profile_box1">
+
+                        <div>
+
+                            <p class="small_text">
+                                Welcome back
+                            </p>
+
+                            <div class="greeting">
+
+                                <h2>Good morning,</h2>
+
+                                <h2>John</h2>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="profile_box2">
+
+                        <!-- Notification -->
+                        <div class="header_icon notification_icon">
+                            <i class="fa-solid fa-bell"></i>
+                            <span class="notification_badge">3</span>
+                        </div>
+
+
+                        <!-- Profile -->
+                        <div class="profile_user">
+
+                            <span class="profile_initial">
+                                J
+                            </span>
+
+                            <div class="user_details">
+
+                                <strong>
+                                    John Carter
+                                </strong>
+
+                                <small>
+                                    Personal Account
+                                </small>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </header>
+
+
+
+                <!-- =================================================
+                 DASHBOARD CONTENT
+            ================================================== -->
+
+                <div class="dashboard_content">
+
+
+                    <!-- =================================================
+                     BALANCE + QUICK ACTIONS
+                ================================================== -->
+
+                    <div class="top_dashboard">
+
+
+                        <!-- ACCOUNT BALANCE -->
+
+                        <section class="account_balance">
+
+                            <div class="balance_top">
+
+                                <div>
+
+                                    <p>
+                                        Available Balance
+                                    </p>
+
+                                    <h1>
+                                        $2,450,000.00
+                                    </h1>
+
+                                </div>
+
+
+                                <button class="balance_eye">
+
+                                    <i class="fa-regular fa-eye"></i>
+
+                                </button>
+
+                            </div>
+
+
+                            <div class="balance_bottom">
+
+                                <div class="account_number">
+                                    <span>Account Number</span>
+
+                                    <div class="number_row">
+                                        <strong id="accountNumber">••••••••••</strong>
+
+                                        <button type="button" class="show_number"
+                                            onclick="toggleNumber('accountNumber', '1234567890')">
+                                            <i class="fa-regular fa-eye"></i>
+                                        </button>
+                                    </div>
+                                </div>
+
+
+                                <div class="routing_number">
+                                    <span>Routing Number</span>
+
+                                    <div class="number_row">
+                                        <strong id="routingNumber">•••••••••</strong>
+
+                                        <button type="button" class="show_number"
+                                            onclick="toggleNumber('routingNumber', '021000021')">
+                                            <i class="fa-regular fa-eye"></i>
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </section>
+
+
+
+                        <!-- QUICK ACTIONS -->
+
+                        <section class="quick">
+
+                            <div class="section_header">
+
+                                <div>
+
+                                    <div class="section_label">
+                                        MONEY MOVEMENT
+                                    </div>
+
+                                    <h2>
+                                        Quick Actions
+                                    </h2>
+
+                                </div>
+
+                            </div>
+
+
+                            <ul class="quick_action">
+
+                                <li>
+
+                                    <a href="#">
+
+                                        <span class="quick_icon">
+                                            <i class="fa-solid fa-arrow-up"></i>
+                                        </span>
+
+                                        <span>
+                                            Send
+                                        </span>
+
+                                    </a>
+
+                                </li>
+
+
+                                <li>
+
+                                    <a href="#">
+
+                                        <span class="quick_icon">
+                                            <i class="fa-solid fa-plus"></i>
+                                        </span>
+
+                                        <span>
+                                            Deposit
+                                        </span>
+
+                                    </a>
+
+                                </li>
+
+
+                                <li>
+
+                                    <a href="#">
+
+                                        <span class="quick_icon">
+                                            <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                                        </span>
+
+                                        <span>
+                                            Transfer
+                                        </span>
+
+                                    </a>
+
+                                </li>
+
+
+                                <li>
+
+                                    <a href="#">
+
+                                        <span class="quick_icon">
+                                            <i class="fa-solid fa-file-invoice-dollar"></i>
+                                        </span>
+
+                                        <span>
+                                            Pay Bill
+                                        </span>
+
+                                    </a>
+
+                                </li>
+
+                            </ul>
+
+                        </section>
+
+                    </div>
+
+
+
+                    <!-- =================================================
+                     MY ACCOUNTS
+                ================================================== -->
+
+                    <section class="accounts_section">
+
+                        <div class="section_header">
+
+                            <div>
+
+                                <div class="section_label">
+                                    YOUR MONEY
+                                </div>
+
+                                <h2>
+                                    My Accounts
+                                </h2>
+
+                            </div>
+
+                            <a href="#">
+                                View all
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+
+                        <div class="accounts_grid">
+
+
+                            <!-- CHECKING -->
+
+                            <div class="account_card">
+
+                                <div class="account_card_top">
+
+                                    <span class="account_card_icon">
+                                        <i class="fa-solid fa-building-columns"></i>
+                                    </span>
+
+                                    <button>
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                    </button>
+
+                                </div>
+
+                                <p>
+                                    Checking Account
+                                </p>
+
+                                <h2>
+                                    $12,450.00
+                                </h2>
+
+                                <span>
+                                    •••• 5678
+                                </span>
+
+                                <div class="account_card_bottom">
+
+                                    <span>
+                                        Available
+                                    </span>
+
+                                    <span class="positive">
+                                        Active
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <!-- SAVINGS -->
+
+                            <div class="account_card">
+
+                                <div class="account_card_top">
+
+                                    <span class="account_card_icon">
+                                        <i class="fa-solid fa-piggy-bank"></i>
+                                    </span>
+
+                                    <button>
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                    </button>
+
+                                </div>
+
+                                <p>
+                                    Savings Account
+                                </p>
+
+                                <h2>
+                                    $8,750.00
+                                </h2>
+
+                                <span>
+                                    •••• 6789
+                                </span>
+
+                                <div class="account_card_bottom">
+
+                                    <span>
+                                        Interest
+                                    </span>
+
+                                    <span class="positive">
+                                        4.25% APY
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <!-- CREDIT CARD -->
+
+                            <div class="account_card credit_card">
+
+                                <div class="account_card_top">
+
+                                    <span class="account_card_icon">
+                                        <i class="fa-solid fa-credit-card"></i>
+                                    </span>
+
+                                    <button>
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                    </button>
+
+                                </div>
+
+                                <p>
+                                    Evercrest Credit Card
+                                </p>
+
+                                <h2>
+                                    $1,245.80
+                                </h2>
+
+                                <span>
+                                    •••• 4291
+                                </span>
+
+                                <div class="account_card_bottom">
+
+                                    <span>
+                                        Available Credit
+                                    </span>
+
+                                    <span>
+                                        $8,754.20
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+
+                    <!-- =================================================
+                     RECENT TRANSACTIONS + UPCOMING PAYMENTS
+                ================================================== -->
+
+                    <div class="dashboard_grid">
+
+
+                        <!-- RECENT TRANSACTIONS -->
+
+                        <section class="transactions_box">
+
+                            <div class="section_header">
+
+                                <div>
+
+                                    <div class="section_label">
+                                        ACTIVITY
+                                    </div>
+
+                                    <h2>
+                                        Recent Transactions
+                                    </h2>
+
+                                </div>
+
+                                <a href="#">
+                                    View all
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+
+                            </div>
+
+
+                            <div class="transaction_list">
+
+
+                                <!-- Transaction 1 -->
+
+                                <div class="transaction">
+
+                                    <div class="transaction_icon">
+                                        <i class="fa-solid fa-mug-hot"></i>
+                                    </div>
+
+                                    <div class="transaction_info">
+
+                                        <strong>
+                                            Starbucks
+                                        </strong>
+
+                                        <span>
+                                            Today • Coffee
+                                        </span>
+
+                                    </div>
+
+                                    <strong class="expense">
+                                        -$5.45
+                                    </strong>
+
+                                </div>
+
+
+
+                                <!-- Transaction 2 -->
+
+                                <div class="transaction">
+
+                                    <div class="transaction_icon">
+                                        <i class="fa-solid fa-money-check-dollar"></i>
+                                    </div>
+
+                                    <div class="transaction_info">
+
+                                        <strong>
+                                            Direct Deposit
+                                        </strong>
+
+                                        <span>
+                                            Today • Payroll
+                                        </span>
+
+                                    </div>
+
+                                    <strong class="income">
+                                        +$2,500.00
+                                    </strong>
+
+                                </div>
+
+
+
+                                <!-- Transaction 3 -->
+
+                                <div class="transaction">
+
+                                    <div class="transaction_icon">
+                                        <i class="fa-solid fa-cart-shopping"></i>
+                                    </div>
+
+                                    <div class="transaction_info">
+
+                                        <strong>
+                                            Amazon
+                                        </strong>
+
+                                        <span>
+                                            Yesterday • Shopping
+                                        </span>
+
+                                    </div>
+
+                                    <strong class="expense">
+                                        -$89.99
+                                    </strong>
+
+                                </div>
+
+
+
+                                <!-- Transaction 4 -->
+
+                                <div class="transaction">
+
+                                    <div class="transaction_icon">
+                                        <i class="fa-solid fa-gas-pump"></i>
+                                    </div>
+
+                                    <div class="transaction_info">
+
+                                        <strong>
+                                            Shell
+                                        </strong>
+
+                                        <span>
+                                            Yesterday • Fuel
+                                        </span>
+
+                                    </div>
+
+                                    <strong class="expense">
+                                        -$45.88
+                                    </strong>
+
+                                </div>
+
+
+
+                                <!-- Transaction 5 -->
+
+                                <div class="transaction">
+
+                                    <div class="transaction_icon">
+                                        <i class="fa-solid fa-utensils"></i>
+                                    </div>
+
+                                    <div class="transaction_info">
+
+                                        <strong>
+                                            The Cheesecake Factory
+                                        </strong>
+
+                                        <span>
+                                            May 22 • Dining
+                                        </span>
+
+                                    </div>
+
+                                    <strong class="expense">
+                                        -$74.25
+                                    </strong>
+
+                                </div>
+
+                            </div>
+
+                        </section>
+
+
+
+                        <!-- UPCOMING PAYMENTS -->
+
+                        <section class="payments_box">
+
+                            <div class="section_header">
+
+                                <div>
+
+                                    <div class="section_label">
+                                        UPCOMING
+                                    </div>
+
+                                    <h2>
+                                        Upcoming Payments
+                                    </h2>
+
+                                </div>
+
+                                <a href="#">
+                                    Manage
+                                </a>
+
+                            </div>
+
+
+                            <div class="payment_list">
+
+
+                                <div class="payment">
+
+                                    <div class="payment_icon">
+                                        <i class="fa-solid fa-bolt"></i>
+                                    </div>
+
+                                    <div>
+
+                                        <strong>
+                                            Electric Bill
+                                        </strong>
+
+                                        <span>
+                                            Due May 28
+                                        </span>
+
+                                    </div>
+
+                                    <strong>
+                                        $120.00
+                                    </strong>
+
+                                </div>
+
+
+                                <div class="payment">
+
+                                    <div class="payment_icon">
+                                        <i class="fa-solid fa-wifi"></i>
+                                    </div>
+
+                                    <div>
+
+                                        <strong>
+                                            Internet
+                                        </strong>
+
+                                        <span>
+                                            Due May 29
+                                        </span>
+
+                                    </div>
+
+                                    <strong>
+                                        $65.99
+                                    </strong>
+
+                                </div>
+
+
+                                <div class="payment">
+
+                                    <div class="payment_icon">
+                                        <i class="fa-solid fa-car"></i>
+                                    </div>
+
+                                    <div>
+
+                                        <strong>
+                                            Auto Loan
+                                        </strong>
+
+                                        <span>
+                                            Due June 1
+                                        </span>
+
+                                    </div>
+
+                                    <strong>
+                                        $450.00
+                                    </strong>
+
+                                </div>
+
+
+                                <div class="payment">
+
+                                    <div class="payment_icon">
+                                        <i class="fa-solid fa-mobile-screen"></i>
+                                    </div>
+
+                                    <div>
+
+                                        <strong>
+                                            Mobile Phone
+                                        </strong>
+
+                                        <span>
+                                            Due June 3
+                                        </span>
+
+                                    </div>
+
+                                    <strong>
+                                        $85.00
+                                    </strong>
+
+                                </div>
+
+                            </div>
+
+                        </section>
+
+                    </div>
+
+
+
+                    <!-- =================================================
+                     SPENDING + SAVINGS
+                ================================================== -->
+
+                    <div class="dashboard_grid">
+
+
+                        <!-- SPENDING -->
+
+                        <section class="spending_box">
+
+                            <div class="section_header">
+
+                                <div>
+
+                                    <div class="section_label">
+                                        FINANCES
+                                    </div>
+
+                                    <h2>
+                                        Spending Overview
+                                    </h2>
+
+                                </div>
+
+                                <button class="period_button">
+                                    This month
+                                    <i class="fa-solid fa-chevron-down"></i>
+                                </button>
+
+                            </div>
+
+
+                            <div class="spending_total">
+
+                                <strong>
+                                    $2,458.75
+                                </strong>
+
+                                <span>
+                                    Total spending this month
+                                </span>
+
+                            </div>
+
+
+                            <div class="spending_categories">
+
+                                <div class="spending_category">
+
+                                    <span>
+                                        <i class="fa-solid fa-cart-shopping"></i>
+                                        Shopping
+                                    </span>
+
+                                    <strong>
+                                        41%
+                                    </strong>
+
+                                </div>
+
+
+                                <div class="spending_category">
+
+                                    <span>
+                                        <i class="fa-solid fa-utensils"></i>
+                                        Food & Dining
+                                    </span>
+
+                                    <strong>
+                                        18%
+                                    </strong>
+
+                                </div>
+
+
+                                <div class="spending_category">
+
+                                    <span>
+                                        <i class="fa-solid fa-car"></i>
+                                        Transportation
+                                    </span>
+
+                                    <strong>
+                                        14%
+                                    </strong>
+
+                                </div>
+
+
+                                <div class="spending_category">
+
+                                    <span>
+                                        <i class="fa-solid fa-house"></i>
+                                        Housing
+                                    </span>
+
+                                    <strong>
+                                        12%
+                                    </strong>
+
+                                </div>
+
+
+                                <div class="spending_category">
+
+                                    <span>
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                        Other
+                                    </span>
+
+                                    <strong>
+                                        15%
+                                    </strong>
+
+                                </div>
+
+                            </div>
+
+                        </section>
+
+
+
+                        <!-- SAVINGS GOAL -->
+
+                        <section class="goal_box">
+
+                            <div class="section_header">
+
+                                <div>
+
+                                    <div class="section_label">
+                                        SAVINGS
+                                    </div>
+
+                                    <h2>
+                                        Savings Goal
+                                    </h2>
+
+                                </div>
+
+                                <a href="#">
+                                    Edit
+                                </a>
+
+                            </div>
+
+
+                            <div class="goal_icon">
+
+                                <i class="fa-solid fa-plane"></i>
+
+                            </div>
+
+
+                            <h3>
+                                Vacation Fund
+                            </h3>
+
+
+                            <div class="goal_amount">
+
+                                <strong>
+                                    $3,200
+                                </strong>
+
+                                <span>
+                                    of $5,000
+                                </span>
+
+                            </div>
+
+
+                            <div class="progress_bar">
+
+                                <div class="progress_value"></div>
+
+                            </div>
+
+
+                            <div class="goal_footer">
+
+                                <span>
+                                    64% complete
+                                </span>
+
+                                <span>
+                                    $1,800 remaining
+                                </span>
+
+                            </div>
+
+                        </section>
+
+                    </div>
+
+
+
+                    <!-- =================================================
+                     CREDIT CARD + SECURITY
+                ================================================== -->
+
+                    <div class="dashboard_grid">
+
+
+                        <!-- CREDIT CARD -->
+
+                        <section class="credit_summary">
+
+                            <div class="section_header">
+
+                                <div>
+
+                                    <div class="section_label">
+                                        CREDIT CARD
+                                    </div>
+
+                                    <h2>
+                                        Evercrest Visa
+                                    </h2>
+
+                                </div>
+
+                                <i class="fa-brands fa-cc-visa"></i>
+
+                            </div>
+
+
+                            <div class="credit_number">
+                                •••• •••• •••• 4291
+                            </div>
+
+
+                            <div class="credit_details">
+
+                                <div>
+
+                                    <span>
+                                        Current Balance
+                                    </span>
+
+                                    <strong>
+                                        $1,245.80
+                                    </strong>
+
+                                </div>
+
+
+                                <div>
+
+                                    <span>
+                                        Available Credit
+                                    </span>
+
+                                    <strong>
+                                        $8,754.20
+                                    </strong>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="credit_due">
+
+                                <span>
+                                    Payment due June 15
+                                </span>
+
+                                <strong>
+                                    $85.00
+                                </strong>
+
+                            </div>
+
+                        </section>
+
+
+
+                        <!-- SECURITY -->
+
+                        <section class="security_box">
+
+                            <div class="section_header">
+
+                                <div>
+
+                                    <div class="section_label">
+                                        PROTECTION
+                                    </div>
+
+                                    <h2>
+                                        Security
+                                    </h2>
+
+                                </div>
+
+                                <i class="fa-solid fa-shield-halved"></i>
+
+                            </div>
+
+
+                            <div class="security_item">
+
+                                <div class="security_check">
+
+                                    <i class="fa-solid fa-check"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Two-factor authentication
+                                    </strong>
+
+                                    <span>
+                                        Enabled
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="security_item">
+
+                                <div class="security_check">
+
+                                    <i class="fa-solid fa-check"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Login alerts
+                                    </strong>
+
+                                    <span>
+                                        Enabled
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <a href="#">
+                                Security settings
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                        </section>
+
+                    </div>
+
+
+
+                    <!-- =================================================
+                     OFFERS / REWARDS
+                ================================================== -->
+
+                    <section class="offers_box">
+
+                        <div class="section_header">
+
+                            <div>
+
+                                <div class="section_label">
+                                    EVERCREST
+                                </div>
+
+                                <h2>
+                                    Rewards & Benefits
+                                </h2>
+
+                            </div>
+
+                            <a href="#">
+                                View rewards
+                            </a>
+
+                        </div>
+
+
+                        <div class="offers_grid">
+
+
+                            <div class="offer">
+
+                                <div class="offer_icon">
+
+                                    <i class="fa-solid fa-star"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        12,450 Reward Points
+                                    </strong>
+
+                                    <p>
+                                        You have points available
+                                        to redeem.
+                                    </p>
+
+                                    <a href="#">
+                                        Redeem now
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="offer">
+
+                                <div class="offer_icon">
+
+                                    <i class="fa-solid fa-percent"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        4.25% Savings APY
+                                    </strong>
+
+                                    <p>
+                                        Grow your savings with
+                                        competitive interest.
+                                    </p>
+
+                                    <a href="#">
+                                        Learn more
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="offer">
+
+                                <div class="offer_icon">
+
+                                    <i class="fa-solid fa-gift"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Exclusive Offers
+                                    </strong>
+
+                                    <p>
+                                        Discover benefits available
+                                        to Evercrest customers.
+                                    </p>
+
+                                    <a href="#">
+                                        Explore offers
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+
+                    <!-- =================================================
+                     SUPPORT
+                ================================================== -->
+
+                    <section class="support_box">
+
+                        <div class="support_icon">
+
+                            <i class="fa-solid fa-headset"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <h3>
+                                Need help?
+                            </h3>
+
+                            <p>
+                                Our customer support team is
+                                available to help you.
+                            </p>
+
+                        </div>
+
+
+                        <a href="#">
+                            Contact support
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </section>
+
+
+                </div>
+
+
+
+                <!-- =================================================
+                 MOBILE BOTTOM NAVIGATION
+            ================================================== -->
+
+                <nav class="mobile_navigation">
+
+                    <ul class="mobile_nav_bar">
+
+
+                        <!-- HOME -->
+
+                        <li class="active">
+
+                            <a href="#">
+
+                                <i class="fa-solid fa-house"></i>
+
+                                <span>
+                                    Home
+                                </span>
+
+                            </a>
+
+                        </li>
+
+
+                        <!-- ACCOUNT -->
+
+                        <li>
+
+                            <a href="#">
+
+                                <i class="fa-solid fa-wallet"></i>
+
+                                <span>
+                                    Account
+                                </span>
+
+                            </a>
+
+                        </li>
+
+
+                        <!-- CARD -->
+
+                        <li>
+
+                            <a href="#">
+
+                                <i class="fa-solid fa-credit-card"></i>
+
+                                <span>
+                                    Card
+                                </span>
+
+                            </a>
+
+                        </li>
+
+
+                        <!-- SETTING -->
+
+                        <li>
+
+                            <a href="#">
+
+                                <i class="fa-solid fa-gear"></i>
+
+                                <span>
+                                    Setting
+                                </span>
+
+                            </a>
+
+                        </li>
+
+                    </ul>
+
+                </nav>
+
+
+            </main>
+
+
+
+            <!-- =================================================
+             RIGHT DESKTOP SECTION
+        ================================================== -->
+
+            <aside class="container__wrapper_left"></aside>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
